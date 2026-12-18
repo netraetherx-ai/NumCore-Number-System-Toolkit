@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NumCore - Conversion History</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- LOGIN AUTHENTICATION CHECK -->
+    <script src="auth.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <h2 class="logo">NumCore</h2>
+
+            <nav>
+                <a href="index.html">🏠 Dashboard</a>
+                <a href="converter.html">🔄 Base Converter</a>
+                <a href="calculator.html">🧮 Calculator</a>
+                <a href="visualizer.html">💻 Binary Visualizer</a>
+                <a href="bitwise.html">⚙️ Bitwise Operations</a>
+                <a href="ascii.html">🔤 ASCII Converter</a>
+                <a href="history.html" class="active">📜 Conversion History</a>
+                <a href="memory.html">💾 Memory Simulator</a>
+                <a href="quiz.html">📝 Number System Quiz</a>
+            </nav>
+
+            <button id="themeToggle">🌙 Toggle Theme</button>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <h1>📜 Conversion History</h1>
+
+            <p>View your previously saved number conversions.</p>
+
+            <section class="section">
+
+                <h2>Your History</h2>
+
+                <div id="historyList">
+                    No conversion history yet.
+                </div>
+
+                <div class="history-buttons">
+
+                    <button id="exportHistoryBtn">
+                        Export History
+                    </button>
+
+                    <button id="clearHistoryBtn">
+                        Clear History
+                    </button>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

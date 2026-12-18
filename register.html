@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NumCore - Register</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <div class="login-card">
+
+            <!-- BRAND -->
+            <div class="login-brand">
+
+                <div class="login-icon">N</div>
+
+                <h1 class="login-logo">NumCore</h1>
+
+            </div>
+
+            <h2>Create Your Account</h2>
+
+            <p class="login-description">
+                Register to get started with NumCore.
+            </p>
+
+            <!-- REGISTRATION FORM -->
+            <form id="registerForm">
+
+                <div class="login-input-group">
+
+                    <label for="registerName">
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="registerName"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+                </div>
+
+                <div class="login-input-group">
+
+                    <label for="registerEmail">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="registerEmail"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                </div>
+
+                <div class="login-input-group">
+
+                    <label for="registerPassword">
+                        Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="registerPassword"
+                        placeholder="Create a password"
+                        minlength="8"
+                        required
+                    >
+
+                </div>
+
+                <!-- PASSWORD STRENGTH -->
+                <div class="password-strength-container">
+
+                    <div class="password-strength-bars">
+
+                        <span class="strength-bar"></span>
+                        <span class="strength-bar"></span>
+                        <span class="strength-bar"></span>
+
+                    </div>
+
+                    <p id="passwordStrength">
+                        Password strength: Not entered
+                    </p>
+
+                </div>
+
+                <div class="login-input-group">
+
+                    <label for="confirmPassword">
+                        Confirm Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="confirmPassword"
+                        placeholder="Confirm your password"
+                        minlength="8"
+                        required
+                    >
+
+                </div>
+
+                <!-- SHOW PASSWORD -->
+                <label class="remember-option">
+
+                    <input
+                        type="checkbox"
+                        id="showRegisterPassword"
+                    >
+
+                    Show Password
+
+                </label>
+
+                <button type="submit" class="login-button">
+                    Create Account →
+                </button>
+
+                <p id="registerMessage"></p>
+
+            </form>
+
+            <!-- LOGIN LINK -->
+            <p class="account-link">
+
+                Already have an account?
+
+                <a href="login.html">
+                    Login
+                </a>
+
+            </p>
+
+            <!-- FOOTER -->
+            <p class="login-footer">
+                © 2026 NumCore. All rights reserved.
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="register.js"></script>
+
+</body>
+</html>

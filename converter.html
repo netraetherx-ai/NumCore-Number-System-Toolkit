@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NumCore - Base Converter</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <h2 class="logo">NumCore</h2>
+
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="converter.html" class="active">Base Converter</a>
+            <a href="calculator.html">Calculator</a>
+            <a href="visualizer.html">Binary Visualizer</a>
+            <a href="bitwise.html">Bitwise Operations</a>
+            <a href="ascii.html">ASCII Converter</a>
+            <a href="history.html">Conversion History</a>
+            <a href="memory.html">Memory Simulator</a>
+            <a href="quiz.html">Number System Quiz</a>
+        </nav>
+
+        <button id="themeToggle">☀️ Light Mode</button>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <h1>🔄 Number System Converter</h1>
+
+        <p>
+            Convert numbers between any bases from 2 to 36.
+        </p>
+
+        <section class="section">
+
+            <h2>Conversion Details</h2>
+
+            <label for="numberInput">Enter Your Number</label>
+
+            <input
+                type="text"
+                id="numberInput"
+                placeholder="Example: 25"
+                autocomplete="off"
+            >
+
+            <div class="converter-grid">
+
+                <!-- CONVERT FROM -->
+                <div>
+
+                    <label for="baseSelect">Convert From</label>
+
+                    <select id="baseSelect">
+
+                        <option value="2">Binary (Base 2)</option>
+                        <option value="3">Base 3</option>
+                        <option value="4">Base 4</option>
+                        <option value="5">Base 5</option>
+                        <option value="6">Base 6</option>
+                        <option value="7">Base 7</option>
+                        <option value="8">Octal (Base 8)</option>
+                        <option value="9">Base 9</option>
+                        <option value="10" selected>Decimal (Base 10)</option>
+                        <option value="11">Base 11</option>
+                        <option value="12">Base 12</option>
+                        <option value="13">Base 13</option>
+                        <option value="14">Base 14</option>
+                        <option value="15">Base 15</option>
+                        <option value="16">Hexadecimal (Base 16)</option>
+                        <option value="17">Base 17</option>
+                        <option value="18">Base 18</option>
+                        <option value="19">Base 19</option>
+                        <option value="20">Base 20</option>
+                        <option value="21">Base 21</option>
+                        <option value="22">Base 22</option>
+                        <option value="23">Base 23</option>
+                        <option value="24">Base 24</option>
+                        <option value="25">Base 25</option>
+                        <option value="26">Base 26</option>
+                        <option value="27">Base 27</option>
+                        <option value="28">Base 28</option>
+                        <option value="29">Base 29</option>
+                        <option value="30">Base 30</option>
+                        <option value="31">Base 31</option>
+                        <option value="32">Base 32</option>
+                        <option value="33">Base 33</option>
+                        <option value="34">Base 34</option>
+                        <option value="35">Base 35</option>
+                        <option value="36">Base 36</option>
+
+                    </select>
+
+                </div>
+
+                <!-- CONVERT TO -->
+                <div>
+
+                    <label for="outputBaseSelect">Convert To</label>
+
+                    <select id="outputBaseSelect">
+
+                        <option value="2">Binary (Base 2)</option>
+                        <option value="3">Base 3</option>
+                        <option value="4">Base 4</option>
+                        <option value="5">Base 5</option>
+                        <option value="6">Base 6</option>
+                        <option value="7">Base 7</option>
+                        <option value="8">Octal (Base 8)</option>
+                        <option value="9">Base 9</option>
+                        <option value="10">Decimal (Base 10)</option>
+                        <option value="11">Base 11</option>
+                        <option value="12">Base 12</option>
+                        <option value="13">Base 13</option>
+                        <option value="14">Base 14</option>
+                        <option value="15">Base 15</option>
+                        <option value="16" selected>Hexadecimal (Base 16)</option>
+                        <option value="17">Base 17</option>
+                        <option value="18">Base 18</option>
+                        <option value="19">Base 19</option>
+                        <option value="20">Base 20</option>
+                        <option value="21">Base 21</option>
+                        <option value="22">Base 22</option>
+                        <option value="23">Base 23</option>
+                        <option value="24">Base 24</option>
+                        <option value="25">Base 25</option>
+                        <option value="26">Base 26</option>
+                        <option value="27">Base 27</option>
+                        <option value="28">Base 28</option>
+                        <option value="29">Base 29</option>
+                        <option value="30">Base 30</option>
+                        <option value="31">Base 31</option>
+                        <option value="32">Base 32</option>
+                        <option value="33">Base 33</option>
+                        <option value="34">Base 34</option>
+                        <option value="35">Base 35</option>
+                        <option value="36">Base 36</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <button id="convertBtn">Convert Number</button>
+
+            <!-- RESULT -->
+            <div class="result-card">
+
+                <h2>Conversion Result</h2>
+
+                <div id="result" class="result"></div>
+
+            </div>
+
+            <!-- STEPS -->
+            <div class="steps-card">
+
+                <h2>Conversion Steps</h2>
+
+                <div id="steps"></div>
+
+            </div>
+
+        </section>
+
+        <a href="index.html">← Back to Dashboard</a>
+
+    </main>
+
+</div>
+
+<!-- AUTHENTICATION AND MAIN JAVASCRIPT -->
+<script src="auth.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,605 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NumCore - Number System Toolkit</title>
+
+    <script src="auth.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <h2 class="logo">NumCore</h2>
+
+            <p class="sidebar-description">
+                Number System Toolkit
+            </p>
+
+            <button id="themeToggle">☀️ Light Mode</button>
+
+            <!-- NAVIGATION -->
+            <nav>
+                <a href="index.html" class="active">Dashboard</a>
+                <a href="converter.html">Base Converter</a>
+                <a href="calculator.html">Calculator</a>
+                <a href="visualizer.html">Binary Visualizer</a>
+                <a href="bitwise.html">Bitwise Operations</a>
+                <a href="ascii.html">ASCII Converter</a>
+                <a href="history.html">Conversion History</a>
+                <a href="memory.html">Memory Simulator</a>
+                <a href="quiz.html">Number System Quiz</a>
+            </nav>
+
+            <!-- USER PROFILE -->
+            <div class="sidebar-profile">
+
+                <div class="profile-avatar" id="profileAvatar">U</div>
+
+                <div class="profile-details">
+                    <h3 id="profileName">User</h3>
+                    <p id="profileEmail">user@email.com</p>
+                </div>
+
+            </div>
+
+            <button
+                type="button"
+                class="edit-profile-btn"
+                onclick="openEditProfile()">
+                ✏️ Edit Profile
+            </button>
+
+            <button
+                type="button"
+                id="logoutButton"
+                onclick="logout()">
+                🚪 Logout
+            </button>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <section id="dashboard">
+
+                <!-- WELCOME SECTION -->
+                <div class="welcome-section">
+
+                    <p class="welcome-label">
+                        YOUR COMPUTER SCIENCE TOOLKIT
+                    </p>
+
+                    <h1 id="welcomeMessage">
+                        Welcome to NumCore
+                    </h1>
+
+                    <p class="dashboard-intro">
+                        Explore number systems in a simple and interactive way.
+                        Convert numbers, perform calculations, understand binary
+                        operations and test your knowledge — all in one place.
+                    </p>
+
+                    <div class="dashboard-actions">
+
+                        <a href="converter.html" class="dashboard-button">
+                            Start Converting →
+                        </a>
+
+                        <a href="quiz.html" class="dashboard-button secondary-button">
+                            Take a Quiz 📝
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- STATISTICS -->
+                <h2 class="dashboard-heading">
+                    Dashboard Overview
+                </h2>
+
+                <div class="stats-container">
+
+                    <div class="stat-card">
+                        <h3>🔢 Total Conversions</h3>
+                        <p id="totalConversions">0</p>
+                        <span>Conversions performed</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>📚 Saved History</h3>
+                        <p id="savedConversions">0</p>
+                        <span>Saved conversion records</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>🛠️ Available Tools</h3>
+                        <p id="availableTools">8</p>
+                        <span>Interactive learning tools</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>📝 Quiz Questions</h3>
+                        <p id="totalQuestions">20</p>
+                        <span>Questions to test your knowledge</span>
+                    </div>
+
+                </div>
+
+                <!-- TOOLS SECTION -->
+                <div class="tools-section">
+
+                    <h2 class="dashboard-heading">
+                        Explore NumCore Tools
+                    </h2>
+
+                    <p class="section-description">
+                        Select any tool below to explore number systems
+                        and computer science concepts.
+                    </p>
+
+                    <div class="dashboard-cards">
+
+                        <a href="converter.html" class="card">
+                            <h3>🔄 Base Converter</h3>
+                            <p>
+                                Convert numbers between binary, decimal,
+                                octal, hexadecimal and custom number bases
+                                from 2 to 36.
+                            </p>
+                            <span>Explore Tool →</span>
+                        </a>
+
+                        <a href="calculator.html" class="card">
+                            <h3>🧮 Calculator</h3>
+                            <p>
+                                Perform addition, subtraction,
+                                multiplication and division using
+                                different number systems.
+                            </p>
+                            <span>Explore Tool →</span>
+                        </a>
+
+                        <a href="visualizer.html" class="card">
+                            <h3>💻 Binary Visualizer</h3>
+                            <p>
+                                Understand binary numbers, digit positions
+                                and their corresponding place values.
+                            </p>
+                            <span>Explore Tool →</span>
+                        </a>
+
+                        <a href="bitwise.html" class="card">
+                            <h3>⚙️ Bitwise Operations</h3>
+                            <p>
+                                Explore AND, OR, XOR, NOT and shift
+                                operations with interactive examples.
+                            </p>
+                            <span>Explore Tool →</span>
+                        </a>
+
+                        <a href="ascii.html" class="card">
+                            <h3>🔤 ASCII Converter</h3>
+                            <p>
+                                Convert text into binary, decimal
+                                and hexadecimal representations.
+                            </p>
+                            <span>Explore Tool →</span>
+                        </a>
+
+                        <a href="history.html" class="card">
+                            <h3>📜 Conversion History</h3>
+                            <p>
+                                View, manage and export your
+                                previously performed conversions.
+                            </p>
+                            <span>Explore Tool →</span>
+                        </a>
+
+                        <a href="memory.html" class="card">
+                            <h3>💾 Memory Simulator</h3>
+                            <p>
+                                Understand memory storage, signed
+                                and unsigned values and overflow.
+                            </p>
+                            <span>Explore Tool →</span>
+                        </a>
+
+                        <a href="quiz.html" class="card">
+                            <h3>📝 Number System Quiz</h3>
+                            <p>
+                                Test your understanding of number
+                                systems through interactive questions.
+                            </p>
+                            <span>Explore Tool →</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- FOOTER -->
+            <footer class="footer">
+
+                <h3>NumCore – Number System Toolkit</h3>
+
+                <p>
+                    An interactive toolkit to learn and explore
+                    number systems and computer science concepts.
+                </p>
+
+                <p>
+                    Built using HTML, CSS and JavaScript.
+                </p>
+
+                <small>
+                    © 2026 NumCore. All rights reserved.
+                </small>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+    <!-- EDIT PROFILE POPUP -->
+    <div class="edit-profile-overlay" id="editProfileOverlay">
+
+        <div class="edit-profile-modal">
+
+            <div class="edit-profile-header">
+
+                <h2>Edit Profile</h2>
+
+                <button
+                    type="button"
+                    class="close-profile-btn"
+                    onclick="closeEditProfile()">
+                    &times;
+                </button>
+
+            </div>
+
+            <p class="edit-profile-description">
+                Update your display name below.
+            </p>
+
+            <form id="editProfileForm">
+
+                <label for="editProfileName">
+                    Display Name
+                </label>
+
+                <input
+                    type="text"
+                    id="editProfileName"
+                    placeholder="Enter your name"
+                    maxlength="50"
+                    required
+                >
+
+                <p id="editProfileMessage" aria-live="polite"></p>
+
+                <div class="edit-profile-actions">
+
+                    <button
+                        type="button"
+                        class="cancel-profile-btn"
+                        onclick="closeEditProfile()">
+                        Cancel
+                    </button>
+
+                    <button
+                        type="submit"
+                        class="save-profile-btn">
+                        Save Changes
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- JAVASCRIPT FILES -->
+    <script src="script.js"></script>
+
+    <!-- USER PROFILE AND EDIT PROFILE -->
+    <script>
+
+        // =====================================
+        // STORAGE HELPER FUNCTIONS
+        // =====================================
+
+        function getStoredValue(keys) {
+
+            for (const key of keys) {
+
+                const localValue = localStorage.getItem(key);
+
+                if (localValue) {
+                    return localValue;
+                }
+
+                const sessionValue = sessionStorage.getItem(key);
+
+                if (sessionValue) {
+                    return sessionValue;
+                }
+
+            }
+
+            return null;
+        }
+
+
+        // =====================================
+        // GET USER DETAILS
+        // =====================================
+
+        let userEmail = getStoredValue([
+            "NumCoreUserEmail",
+            "NumCoreUserEmail",
+            "NumCoreRegisteredEmail",
+            "NumCoreRegisteredEmail"
+        ]);
+
+        let userName = getStoredValue([
+            "NumCoreUserName",
+            "NumCoreUserName",
+            "NumCoreRegisteredName",
+            "NumCoreRegisteredName"
+        ]);
+
+
+        // =====================================
+        // GET HTML ELEMENTS
+        // =====================================
+
+        const welcomeMessage =
+            document.getElementById("welcomeMessage");
+
+        const profileName =
+            document.getElementById("profileName");
+
+        const profileEmail =
+            document.getElementById("profileEmail");
+
+        const profileAvatar =
+            document.getElementById("profileAvatar");
+
+        const editProfileOverlay =
+            document.getElementById("editProfileOverlay");
+
+        const editProfileForm =
+            document.getElementById("editProfileForm");
+
+        const editProfileName =
+            document.getElementById("editProfileName");
+
+        const editProfileMessage =
+            document.getElementById("editProfileMessage");
+
+
+        // =====================================
+        // DISPLAY USER INFORMATION
+        // =====================================
+
+        function displayUserProfile() {
+
+            const displayName =
+                userName ||
+                (userEmail ? userEmail.split("@")[0] : "User");
+
+            welcomeMessage.textContent =
+                "Welcome to NumCore, " + displayName + "!";
+
+            profileName.textContent = displayName;
+
+            profileAvatar.textContent =
+                displayName.charAt(0).toUpperCase();
+
+            profileEmail.textContent =
+                userEmail || "Email not available";
+
+        }
+
+        displayUserProfile();
+
+
+        // =====================================
+        // SAVE NAME IN STORAGE
+        // =====================================
+
+        function saveUserName(name) {
+
+            const emailKeys = [
+                "NumCoreUserEmail",
+                "NumCoreUserEmail"
+            ];
+
+            let useLocalStorage = emailKeys.some(
+                key => localStorage.getItem(key)
+            );
+
+            let storage = useLocalStorage
+                ? localStorage
+                : sessionStorage;
+
+            // Save using both compatible name keys
+            storage.setItem("NumCoreUserName", name);
+            storage.setItem("NumCoreUserName", name);
+
+            // Update registered name if available
+            if (localStorage.getItem("NumCoreRegisteredEmail")) {
+
+                localStorage.setItem(
+                    "NumCoreRegisteredName",
+                    name
+                );
+
+            }
+
+            if (localStorage.getItem("NumCoreRegisteredEmail")) {
+
+                localStorage.setItem(
+                    "NumCoreRegisteredName",
+                    name
+                );
+
+            }
+
+        }
+
+
+        // =====================================
+        // OPEN EDIT PROFILE POPUP
+        // =====================================
+
+        function openEditProfile() {
+
+            editProfileName.value = profileName.textContent;
+
+            editProfileMessage.textContent = "";
+            editProfileMessage.className = "";
+
+            editProfileOverlay.classList.add("active");
+
+            editProfileName.focus();
+
+        }
+
+
+        // =====================================
+        // CLOSE EDIT PROFILE POPUP
+        // =====================================
+
+        function closeEditProfile() {
+
+            editProfileOverlay.classList.remove("active");
+
+            editProfileMessage.textContent = "";
+            editProfileMessage.className = "";
+
+        }
+
+
+        // =====================================
+        // SAVE PROFILE CHANGES
+        // =====================================
+
+        editProfileForm.addEventListener(
+            "submit",
+            function (event) {
+
+                event.preventDefault();
+
+                const updatedName =
+                    editProfileName.value.trim();
+
+                if (updatedName === "") {
+
+                    editProfileMessage.textContent =
+                        "Please enter your name.";
+
+                    editProfileMessage.className =
+                        "error-message";
+
+                    return;
+
+                }
+
+                if (updatedName.length > 50) {
+
+                    editProfileMessage.textContent =
+                        "Name cannot exceed 50 characters.";
+
+                    editProfileMessage.className =
+                        "error-message";
+
+                    return;
+
+                }
+
+                // Update current name
+                userName = updatedName;
+
+                // Save name
+                saveUserName(updatedName);
+
+                // Update dashboard display
+                displayUserProfile();
+
+                // Show success message
+                editProfileMessage.textContent =
+                    "Profile updated successfully!";
+
+                editProfileMessage.className =
+                    "success-message";
+
+                // Close popup after success
+                setTimeout(function () {
+
+                    closeEditProfile();
+
+                }, 1200);
+
+            }
+        );
+
+
+        // =====================================
+        // CLOSE POPUP WHEN CLICKING OUTSIDE
+        // =====================================
+
+        editProfileOverlay.addEventListener(
+            "click",
+            function (event) {
+
+                if (event.target === editProfileOverlay) {
+                    closeEditProfile();
+                }
+
+            }
+        );
+
+
+        // =====================================
+        // CLOSE POPUP USING ESCAPE KEY
+        // =====================================
+
+        document.addEventListener(
+            "keydown",
+            function (event) {
+
+                if (
+                    event.key === "Escape" &&
+                    editProfileOverlay.classList.contains("active")
+                ) {
+
+                    closeEditProfile();
+
+                }
+
+            }
+        );
+
+    </script>
+
+</body>
+</html>

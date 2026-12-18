@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NumCore - ASCII Converter</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- LOGIN AUTHENTICATION CHECK -->
+    <script src="auth.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <h2 class="logo">NumCore</h2>
+
+            <nav>
+                <a href="index.html">🏠 Dashboard</a>
+                <a href="converter.html">🔄 Base Converter</a>
+                <a href="calculator.html">🧮 Calculator</a>
+                <a href="visualizer.html">💻 Binary Visualizer</a>
+                <a href="bitwise.html">⚙️ Bitwise Operations</a>
+                <a href="ascii.html" class="active">🔤 ASCII Converter</a>
+                <a href="history.html">📜 Conversion History</a>
+                <a href="memory.html">💾 Memory Simulator</a>
+                <a href="quiz.html">📝 Number System Quiz</a>
+            </nav>
+
+            <button id="themeToggle">🌙 Toggle Theme</button>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <h1>🔤 ASCII Converter</h1>
+
+            <p>Convert text characters into decimal, binary and hexadecimal values.</p>
+
+            <section class="section">
+
+                <h2>Text to Number Converter</h2>
+
+                <label for="asciiInput">Enter Text:</label>
+
+                <input
+                    type="text"
+                    id="asciiInput"
+                    placeholder="Enter a word or sentence"
+                >
+
+                <button id="asciiBtn">Convert Text</button>
+
+                <div id="asciiResult"></div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+

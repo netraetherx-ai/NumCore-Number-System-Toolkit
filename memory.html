@@ -1,0 +1,87 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NumCore - Memory Simulator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- LOGIN AUTHENTICATION CHECK -->
+    <script src="auth.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <h2 class="logo">NumCore</h2>
+
+            <nav>
+                <a href="index.html">Dashboard</a>
+                <a href="converter.html">Base Converter</a>
+                <a href="calculator.html">Calculator</a>
+                <a href="visualizer.html">Binary Visualizer</a>
+                <a href="bitwise.html">Bitwise Operations</a>
+                <a href="ascii.html">ASCII Converter</a>
+                <a href="history.html">Conversion History</a>
+                <a href="memory.html" class="active">Memory Simulator</a>
+                <a href="quiz.html">Number System Quiz</a>
+            </nav>
+
+            <button id="themeToggle">Toggle Theme</button>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <h1>Memory Simulator 💾</h1>
+            <p>Understand how numbers are stored in computer memory.</p>
+
+            <section class="section">
+
+                <h2>Memory Configuration</h2>
+
+                <label for="memoryInput">Enter a Number:</label>
+                <input
+                    type="number"
+                    id="memoryInput"
+                    placeholder="Enter a number"
+                >
+
+                <label for="memorySize">Select Memory Size:</label>
+                <select id="memorySize">
+                    <option value="8">8-bit</option>
+                    <option value="16">16-bit</option>
+                    <option value="32">32-bit</option>
+                    <option value="64">64-bit</option>
+                </select>
+
+                <label for="memoryType">Select Number Type:</label>
+                <select id="memoryType">
+                    <option value="signed">Signed</option>
+                    <option value="unsigned">Unsigned</option>
+                </select>
+
+                <button id="memoryBtn">Simulate Memory</button>
+
+                <div id="memoryResult" class="result"></div>
+
+                <div id="overflowResult" class="result"></div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
